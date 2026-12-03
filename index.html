@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@500;600;700;800;900&family=Exo+2:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#090b10;--panel:#111720;--panel2:#171f2a;--line:#293442;--text:#f3f5f7;--muted:#9ba8b7;--gold:#d6ad55;--gold2:#f0ce80;--display:'Barlow Condensed',Impact,sans-serif;--body:Barlow,Arial,sans-serif;--num:'Exo 2',sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);font:16px/1.5 var(--body);background-color:var(--bg);background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px),radial-gradient(ellipse at 78% 8%,rgba(214,173,85,.10),transparent 38%);background-size:32px 32px,32px 32px,auto}a{color:inherit}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}.top{position:sticky;top:0;z-index:20;background:rgba(9,11,16,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(214,173,85,.55)}.topin{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brandimg{width:43px;height:43px;object-fit:contain;display:block}.brandmark{display:grid;place-items:center;width:43px;height:43px;border:1px solid var(--gold);color:var(--gold);font:900 24px/1 var(--display);transform:skew(-7deg)}.brandtext strong{display:block;font:800 23px/.9 var(--display);letter-spacing:.07em;text-transform:uppercase}.brandtext small{display:block;margin-top:5px;color:var(--muted);font:700 9px/1 var(--body);letter-spacing:.25em;text-transform:uppercase}.nav{display:flex;align-items:center;gap:clamp(12px,2.3vw,30px)}.nav a{text-decoration:none;color:var(--muted);font:700 17px var(--display);letter-spacing:.05em;text-transform:uppercase;padding:28px 0 24px;border-bottom:3px solid transparent}.nav a:hover,.nav a.active{color:var(--text);border-color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;font:700 14px var(--display);text-transform:uppercase}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);font:16px/1.5 var(--body);background-color:var(--bg);background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px),radial-gradient(ellipse at 78% 8%,rgba(214,173,85,.10),transparent 38%);background-size:32px 32px,32px 32px,auto}a{color:inherit}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}.top{position:sticky;top:0;z-index:20;background:rgba(9,11,16,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(214,173,85,.55)}.topin{position:relative;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brandimg{width:43px;height:43px;object-fit:contain;display:block}.brandmark{display:grid;place-items:center;width:43px;height:43px;border:1px solid var(--gold);color:var(--gold);font:900 24px/1 var(--display);transform:skew(-7deg)}.brandtext strong{display:block;font:800 23px/.9 var(--display);letter-spacing:.07em;text-transform:uppercase}.brandtext small{display:block;margin-top:5px;color:var(--muted);font:700 9px/1 var(--body);letter-spacing:.25em;text-transform:uppercase}.nav{display:flex;align-items:center;gap:clamp(12px,2.3vw,30px)}.nav a{text-decoration:none;color:var(--muted);font:700 17px var(--display);letter-spacing:.05em;text-transform:uppercase;padding:28px 0 24px;border-bottom:3px solid transparent}.nav a:hover,.nav a.active{color:var(--text);border-color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;font:700 14px var(--display);text-transform:uppercase}
 .hero{position:relative;overflow:hidden;margin:34px auto 28px;min-height:390px;border:1px solid #35404c;background:#080b10 url('assets/media/ddm-hero-poster.jpg') center/cover no-repeat;display:flex;align-items:center}.hero:after{content:'DDM';position:absolute;right:-12px;bottom:-100px;color:rgba(214,173,85,.055);font:900 clamp(220px,36vw,460px)/.9 var(--display);letter-spacing:-.07em;pointer-events:none}.hero-content{position:relative;z-index:1;max-width:690px;padding:54px clamp(26px,6vw,76px)}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
 .hero:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(8,11,16,.94) 0%,rgba(12,17,24,.82) 53%,rgba(16,20,27,.58) 100%)}
@@ -50,7 +50,7 @@
 
 @media(max-width:620px){.sponsor-footer{padding:22px 0}.partner-heading{gap:10px;font-size:11px;letter-spacing:.14em}.partner-logo{padding:8px 5px;min-height:52px}.powered-row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}.powered-row .partner-logo:nth-child(odd){border-left:0}.powered-row .partner-logo:last-child{grid-column:1/-1}.official-row{grid-template-columns:1fr}.official-row .partner-logo+.partner-logo{border-left:0;border-top:1px solid rgba(220,225,232,.4)}.media-row{max-width:100%}.partner-logo img{max-height:42px}}
 
-@media(max-width:850px){.series-grid{grid-template-columns:repeat(2,1fr)}.nav{gap:13px}.nav a{font-size:15px}.lower-grid{grid-template-columns:1fr}}@media(max-width:620px){.topin{min-height:66px}.brandmark{width:38px;height:38px}.brandtext strong{font-size:20px}.menu{display:block}.nav{display:none;position:absolute;top:66px;left:0;right:0;padding:10px 20px 18px;background:#0b0e14;border-bottom:1px solid var(--gold);flex-wrap:wrap;gap:0 22px}.nav.open{display:flex}.nav a{padding:10px 0;border-bottom-width:2px}.hero{margin-top:20px;min-height:360px}.hero-content{padding:40px 24px}.hero p{font-size:15px}.section-head{align-items:start;flex-direction:column}.series-grid{gap:9px}.series{min-height:205px;padding:16px}.series h3{font-size:31px}.series p{font-size:12px}.series-bottom{font-size:12px}.wrap{width:min(100% - 28px,1180px)}}@media(max-width:390px){.series-grid{grid-template-columns:1fr}.series{min-height:175px}}
+@media(max-width:850px){.series-grid{grid-template-columns:repeat(2,1fr)}.nav{gap:13px}.nav a{font-size:15px}.lower-grid{grid-template-columns:1fr}}@media(max-width:620px){.topin{min-height:66px}.brandmark{width:38px;height:38px}.brandtext strong{font-size:20px}.menu{display:block}.nav{display:none;position:absolute;top:100%;left:0;right:0;z-index:30;padding:10px 20px 18px;background:#0b0e14;border-bottom:1px solid var(--gold);flex-wrap:wrap;gap:0 22px}.nav.open{display:flex}.nav a{padding:10px 0;border-bottom-width:2px}.hero{margin-top:20px;min-height:360px}.hero-content{padding:40px 24px}.hero p{font-size:15px}.section-head{align-items:start;flex-direction:column}.series-grid{gap:9px}.series{min-height:205px;padding:16px}.series h3{font-size:31px}.series p{font-size:12px}.series-bottom{font-size:12px}.wrap{width:min(100% - 28px,1180px)}}@media(max-width:390px){.series-grid{grid-template-columns:1fr}.series{min-height:175px}}
 
 /* Homepage sponsor footer alignment and scale refinement */
 .sponsor-footer{width:min(1180px,calc(100% - 40px));max-width:1180px;box-sizing:border-box;margin:18px auto 28px;border-top:0}
@@ -264,6 +264,46 @@
 <meta name="twitter:description" content="Four championships. One racing league. Follow the drivers, teams and stories of Dog Dad Motorsports.">
 <meta name="twitter:image" content="https://dogdadmotorsports.netlify.app/assets/ddm-social-preview.jpg">
 
+<style>
+/* Mobile-only: place AMD in the right column, directly across from NVIDIA. */
+@media (max-width: 620px) {
+  .powered-row .partner-logo.amd {
+    grid-column: 2;
+    justify-self: stretch;
+    width: auto;
+    background: transparent;
+    position: relative;
+    z-index: 1;
+  }
+}
+
+/* Official timekeeper — original approved scale; divider-only adjustment */
+.race-event-timer .ddm-official-timekeeper{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;flex:0 0 190px;min-width:0;padding:0 12px;text-align:center;position:relative;border-left:0}
+.ddm-official-timekeeper-label{color:var(--gold);font:800 9px/1 var(--body);letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
+.ddm-official-timekeeper img{display:block;width:100%;max-width:174px;height:46px;object-fit:contain}
+.race-event-timer .ddm-official-timekeeper:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);height:42px;width:1px;background:rgba(220,225,232,.25);pointer-events:none}
+@media(max-width:760px){
+ .race-event-timer .ddm-official-timekeeper{flex:1 1 auto;padding:0 8px;min-height:48px}
+ .ddm-official-timekeeper-label{font-size:8px}
+ .ddm-official-timekeeper img{max-width:145px;height:38px}
+ .race-event-timer .ddm-official-timekeeper:before{height:38px}
+}
+@media(max-width:420px){
+ .ddm-official-timekeeper{padding:0 4px}
+ .ddm-official-timekeeper-label{font-size:7px;letter-spacing:.08em}
+ .ddm-official-timekeeper img{max-width:112px;height:30px}
+}
+
+
+/* AP background watermark only — timer strip */
+.race-event-details{position:relative;isolation:isolate;overflow:hidden}
+.race-event-details:before{content:"";position:absolute;z-index:0;left:29%;top:50%;transform:translate(-50%,-50%);width:176px;height:88px;background:url("assets/ap-watermark.png") center/contain no-repeat;opacity:1;pointer-events:none}
+.race-event-info,.race-event-timer{position:relative;z-index:1}
+@media(max-width:760px){
+ .race-event-details:before{left:39%;width:120px;height:60px}
+}
+
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap topin">
@@ -278,7 +318,7 @@
       <div class="race-event-start">All series simultaneously <span>·</span> 8:00 PM CST</div>
     </div>
     <div class="race-event-timer">
-      <div class="race-event-timer-label">Time until lights out</div>
+      <div class="ddm-official-timekeeper" aria-label="Official Timekeeper: Audemars Piguet"><div class="ddm-official-timekeeper-label">Official Timekeeper</div><img src="assets/ap-wordmark.png" alt="Audemars Piguet — Le Brassus"></div>
       <div class="countdown" id="night-one-countdown" role="timer" aria-label="Countdown to Night One">
         <div class="count-unit"><strong id="count-days">--</strong><span>Days</span></div>
         <div class="count-unit"><strong id="count-hours">--</strong><span>Hours</span></div>
@@ -291,7 +331,7 @@
 
 
 <main class="wrap">
-<section class="hero" aria-labelledby="hero-title"><video class="hero-video" muted loop playsinline preload="none" poster="assets/media/ddm-hero-poster.jpg" aria-hidden="true"><source src="assets/media/ddm-hero-background.mp4" type="video/mp4"></video><div class="hero-content"><div class="eyebrow">The home of DDM racing</div><h1 id="hero-title">Built to race.<span>Driven together.</span></h1><p>One league. Multiple championships. Follow the drivers, teams and stories shaping Dog Dad Motorsports across every series.</p><div class="actions"><a class="btn" href="#championships">Explore championships <span aria-hidden="true">↗</span></a><a class="btn secondary" href="legacy.html">Explore the legacy</a></div></div></section>
+<section class="hero" aria-labelledby="hero-title"><video class="hero-video" muted loop playsinline preload="none" poster="assets/media/ddm-hero-poster.jpg" aria-hidden="true"><source src="assets/media/ddm-hero-background.mp4" type="video/mp4"></video><div class="hero-content"><div class="eyebrow">The home of DDM racing</div><h1 id="hero-title">Every driver.<span>Every series.</span><span>Every story.</span></h1><p>One league. Multiple championships. Follow the drivers, teams and stories shaping Dog Dad Motorsports across every series.</p><div class="actions"><a class="btn" href="#championships">Explore championships <span aria-hidden="true">↗</span></a><a class="btn secondary" href="legacy.html">Explore the legacy</a></div></div></section>
 
 
 <section class="lower-grid" aria-label="League information">

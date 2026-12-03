@@ -702,6 +702,135 @@ button, .btn, .round.selected { border-color:#d6ad55 !important; }
   .tablewrap table { font-size: 12px; }
 }
 
+
+/* DDM timer strip parity: match the homepage timer dimensions and typography */
+.ddm-race-strip{width:100%;min-height:58px;margin:0;padding:7px max(20px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(90deg,rgba(19,26,36,.96),rgba(15,21,30,.96));border-top:0;border-bottom:1px solid rgba(214,173,85,.55);position:relative;isolation:isolate;overflow:hidden}
+.ddm-race-strip:after{content:"";position:absolute;top:0;left:50%;width:100vw;transform:translateX(-50%);border-top:1px solid rgba(255,255,255,.16);pointer-events:none}
+.ddm-race-info{min-width:0;position:relative;z-index:1}
+.ddm-race-round{font-size:9px;letter-spacing:.12em}
+.ddm-race-title{font-size:20px;margin-top:2px;line-height:.95}
+.ddm-race-start{font-size:11px;margin-top:2px}
+.ddm-race-timer{display:flex;align-items:center;gap:12px;position:relative;z-index:1}
+.ddm-race-countdown{display:flex;align-items:center;gap:0}
+.ddm-race-countdown>div{width:66px;min-height:42px;padding:2px 7px;border:0;border-left:1px solid rgba(220,225,232,.25);background:transparent}
+.ddm-race-countdown>div:last-child{border-right:1px solid rgba(220,225,232,.25)}
+.ddm-race-countdown strong{font-size:23px;line-height:1;font-variant-numeric:tabular-nums}
+.ddm-race-countdown span{font-size:8px;margin-top:3px;letter-spacing:.12em}
+@media(max-width:760px){.ddm-race-strip{width:100%;min-height:unset;padding:9px 14px;align-items:flex-start;flex-direction:column;gap:8px;background:linear-gradient(90deg,rgba(19,26,36,.98),rgba(15,21,30,.98))}.ddm-race-timer{width:100%;justify-content:space-between;gap:8px}.ddm-race-countdown{flex:1;justify-content:flex-end}.ddm-race-countdown>div{width:54px;min-height:38px}.ddm-race-countdown strong{font-size:20px}}
+@media(max-width:420px){.ddm-race-strip{gap:6px}.ddm-race-round{font-size:8px}.ddm-race-title{font-size:18px}.ddm-race-timer .ddm-official-timekeeper-label{display:none}.ddm-race-countdown>div{width:auto;flex:1}.ddm-race-countdown strong{font-size:18px}}
+
+
+
+/* Canonical League HQ timer strip — exact index.html rules */
+/* F1-inspired two-tier race event header, adapted to DDM styling */
+.next-race{margin:0 auto 28px;padding:0;border:1px solid #303b48;background:rgba(7,10,15,.96);position:relative;overflow:hidden;display:block}
+.race-event-nav{height:56px;display:flex;align-items:stretch;background:linear-gradient(110deg,#171a22 0%,#10131a 58%,#191d26 100%);border-bottom:1px solid rgba(214,173,85,.42);padding:0 18px}
+.race-event-brand{width:82px;display:flex;align-items:center;justify-content:flex-start;padding-right:18px;border-right:1px solid rgba(255,255,255,.12)}
+.race-event-brand img{width:58px;height:42px;object-fit:contain}
+.race-event-tab{height:100%;display:flex;align-items:center;padding:0 22px;color:#aeb8c5;font:800 13px var(--body);text-transform:uppercase;letter-spacing:.07em;white-space:nowrap}
+.race-event-tab.active{color:#fff;border-bottom:3px solid var(--gold);padding-top:3px}
+.race-event-spacer{flex:1}
+.race-event-label{display:flex;align-items:center;color:#aeb8c5;font:800 10px var(--body);letter-spacing:.16em;text-transform:uppercase}
+.race-event-details{min-height:82px;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(90deg,rgba(8,11,16,.98),rgba(16,20,27,.96))}
+.race-event-info{min-width:0}
+.race-event-round{color:var(--gold);font:800 10px var(--body);letter-spacing:.12em;text-transform:uppercase}
+.race-event-round span{padding:0 5px;color:#8793a2}
+.race-event-title{margin-top:4px;color:#f4f5f7;font:900 23px/.95 var(--display);text-transform:uppercase}
+.race-event-title span{margin-left:5px;color:var(--gold);font:400 26px Arial,sans-serif}
+.race-event-start{margin-top:5px;color:#aab5c3;font:12px var(--body)}
+.race-event-start span{padding:0 4px;color:#687687}
+.race-event-timer{display:flex;align-items:center;gap:14px}
+.race-event-timer-label{color:#aeb8c5;font:800 9px var(--body);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.countdown{display:flex;align-items:center;gap:0;position:relative;z-index:1}
+.count-unit{width:66px;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:0;border-left:1px solid rgba(220,225,232,.25);background:transparent}
+.count-unit:last-child{border-right:1px solid rgba(220,225,232,.25)}
+.count-unit strong{color:#f4f5f7;font:800 25px/1 var(--num);font-variant-numeric:tabular-nums}
+.count-unit span{margin-top:5px;color:var(--gold);font:800 9px var(--body);letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:760px){.race-event-nav{height:50px;padding:0 12px}.race-event-brand{width:58px;padding-right:10px}.race-event-brand img{width:44px;height:36px}.race-event-tab{padding:0 12px;font-size:10px}.race-event-label{font-size:8px}.race-event-details{align-items:flex-start;flex-direction:column;padding:14px;gap:12px}.race-event-timer{width:100%;justify-content:space-between;gap:8px}.race-event-timer-label{display:none}.countdown{width:100%;justify-content:space-between}.count-unit{width:auto;flex:1;min-height:48px}.count-unit strong{font-size:22px}}
+@media(max-width:420px){.race-event-tab{padding:0 8px;font-size:9px}.race-event-label{display:none}.race-event-round{font-size:8px}.count-unit strong{font-size:19px}.count-unit span{font-size:8px}}
+ 
+/* Night One event strip is part of the sticky primary navigation */
+.top .race-event-details{width:min(1180px,calc(100% - 40px));min-height:58px;margin:0 auto;padding:7px 0;display:flex;align-items:center;justify-content:space-between;gap:24px;background:transparent;border-top:1px solid rgba(255,255,255,.12)}
+.top .race-event-info{min-width:0}
+.top .race-event-round{font-size:9px}
+.top .race-event-title{font-size:20px;margin-top:2px}
+.top .race-event-start{font-size:11px;margin-top:2px}
+.top .race-event-timer{display:flex;align-items:center;gap:12px}
+.top .race-event-timer-label{font-size:8px}
+.top .countdown{display:flex;align-items:center;gap:0}
+.top .count-unit{width:66px;min-height:42px;padding:2px 7px;border:0;border-left:1px solid rgba(220,225,232,.25);background:transparent}
+.top .count-unit:last-child{border-right:1px solid rgba(220,225,232,.25)}
+.top .count-unit strong{font-size:23px}
+.top .count-unit span{font-size:8px;margin-top:3px}
+@media(max-width:760px){
+ .top .race-event-details{width:calc(100% - 28px);min-height:unset;padding:9px 0;align-items:flex-start;flex-direction:column;gap:8px}
+ .top .race-event-timer{width:100%;justify-content:space-between;gap:8px}
+ .top .race-event-timer-label{display:block}
+ .top .countdown{flex:1;justify-content:flex-end}
+ .top .count-unit{width:54px;min-height:38px}
+ .top .count-unit strong{font-size:20px}
+}
+@media(max-width:420px){
+ .top .race-event-details{gap:6px}
+ .top .race-event-round{font-size:8px}
+ .top .race-event-title{font-size:18px}
+ .top .race-event-timer-label{display:none}
+ .top .count-unit{width:auto;flex:1}
+ .top .count-unit strong{font-size:18px}
+}
+
+/* Full-bleed separator between the primary navigation and sticky race timer */
+.top .race-event-details{position:relative;border-top:0}
+.top .race-event-details:before{content:"";position:absolute;top:0;left:50%;width:100vw;transform:translateX(-50%);border-top:1px solid rgba(255,255,255,.16);pointer-events:none}
+ 
+/* Subtle contrast for the sticky Night One timer strip */
+.top .race-event-details{
+  width:100%;
+  padding-left:max(20px,calc((100% - 1180px)/2));
+  padding-right:max(20px,calc((100% - 1180px)/2));
+  background:linear-gradient(90deg,rgba(19,26,36,.96),rgba(15,21,30,.96));
+}
+@media(max-width:760px){
+  .top .race-event-details{width:100%;padding:9px 14px;background:linear-gradient(90deg,rgba(19,26,36,.98),rgba(15,21,30,.98))}
+}
+
+
+/* Official timekeeper — original approved scale; divider-only adjustment */
+.race-event-timer .ddm-official-timekeeper{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;flex:0 0 190px;min-width:0;padding:0 12px;text-align:center;position:relative;border-left:0}
+.ddm-official-timekeeper-label{color:var(--gold);font:800 9px/1 var(--body);letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
+.ddm-official-timekeeper img{display:block;width:100%;max-width:174px;height:46px;object-fit:contain}
+.race-event-timer .ddm-official-timekeeper:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);height:42px;width:1px;background:rgba(220,225,232,.25);pointer-events:none}
+@media(max-width:760px){
+ .race-event-timer .ddm-official-timekeeper{flex:1 1 auto;padding:0 8px;min-height:48px}
+ .ddm-official-timekeeper-label{font-size:8px}
+ .ddm-official-timekeeper img{max-width:145px;height:38px}
+ .race-event-timer .ddm-official-timekeeper:before{height:38px}
+}
+@media(max-width:420px){
+ .ddm-official-timekeeper{padding:0 4px}
+ .ddm-official-timekeeper-label{font-size:7px;letter-spacing:.08em}
+ .ddm-official-timekeeper img{max-width:112px;height:30px}
+}
+
+
+/* AP background watermark only — timer strip */
+.race-event-details{position:relative;isolation:isolate;overflow:hidden}
+.race-event-details:before{content:"";position:absolute;z-index:0;left:29%;top:50%;transform:translate(-50%,-50%);width:176px;height:88px;background:url("assets/ap-watermark.png") center/contain no-repeat;opacity:1;pointer-events:none}
+.race-event-info,.race-event-timer{position:relative;z-index:1}
+@media(max-width:760px){
+ .race-event-details:before{left:39%;width:120px;height:60px}
+}
+
+
+
+/* Header alignment parity: match the homepage header container width.
+   Scoped to the championship header so page content widths remain unchanged. */
+.top > .topin {
+  width: min(1180px, calc(100% - 40px));
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
 </style>
 
 <style id="formula-only-season-archive">
@@ -818,6 +947,27 @@ body {
 .ddm-race-countdown span{font:800 8px var(--body);letter-spacing:.12em}
 @media(max-width:760px){.ddm-race-countdown strong{font-size:20px}}
 @media(max-width:420px){.ddm-race-title{font-size:18px}.ddm-race-round{font-size:8px}.ddm-race-countdown strong{font-size:18px}}
+
+/* Official timekeeper — original approved scale; divider-only adjustment */
+.ddm-race-timer .ddm-official-timekeeper{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;flex:0 0 176px;min-width:0;padding:0 10px;text-align:center;position:relative;border-left:0}
+.ddm-official-timekeeper-label{color:var(--accent);font:800 8px/1 var(--body);letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
+.ddm-official-timekeeper img{display:block;width:100%;max-width:160px;height:42px;object-fit:contain}
+.ddm-race-timer .ddm-official-timekeeper:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);height:40px;width:1px;background:rgba(220,225,232,.25);pointer-events:none}
+@media(max-width:760px){
+ .ddm-race-timer .ddm-official-timekeeper{flex:1 1 auto;padding:0 8px;min-height:44px}
+ .ddm-official-timekeeper-label{font-size:7px}
+ .ddm-official-timekeeper img{max-width:136px;height:34px}
+ .ddm-race-timer .ddm-official-timekeeper:before{height:36px}
+}
+@media(max-width:420px){
+ .ddm-race-timer .ddm-official-timekeeper{padding:0 4px}
+ .ddm-official-timekeeper-label{font-size:6px;letter-spacing:.08em}
+ .ddm-official-timekeeper img{max-width:108px;height:28px}
+}
+
+
+/* Championship pages use the exact shared homepage watermark rule on .race-event-details. */
+
 </style>
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="shortcut icon" href="favicon.ico">
@@ -899,22 +1049,22 @@ const SPRINTS = [];
     <a class="back-link" href="index.html" aria-label="Back to home">← Home</a>
     <nav class="nav" aria-label="Main navigation"><a href="#results" id="tab-results" class="active">Results</a><a href="#standings" id="tab-standings">Standings</a><a href="#stats" id="tab-stats">Stats</a><a href="#drivers" id="tab-drivers">Drivers</a><a href="#championships" id="tab-championships">Championships</a></nav>
   </div>
-</div><div class="ddm-race-strip" aria-label="Next scheduled race">
-  <div class="ddm-race-info">
-    <div class="ddm-race-round">IRACING CHAMPIONSHIPS <span>•</span> DECEMBER 4, 2026</div>
-    <div class="ddm-race-title">Night One <span aria-hidden="true">›</span></div>
-    <div class="ddm-race-start">All series simultaneously <span>·</span> 8:00 PM CST</div>
-  </div>
-  <div class="ddm-race-timer">
-    <div class="ddm-race-label">Time until lights out</div>
-    <div class="ddm-race-countdown" role="timer" aria-label="Countdown to Night One">
-      <div><strong data-race-days>--</strong><span>Days</span></div>
-      <div><strong data-race-hours>--</strong><span>Hours</span></div>
-      <div><strong data-race-minutes>--</strong><span>Minutes</span></div>
-      <div><strong data-race-seconds>--</strong><span>Seconds</span></div>
+</div><div class="race-event-details ddm-race-strip">
+    <div class="race-event-info ddm-race-info">
+      <div class="race-event-round ddm-race-round">IRACING CHAMPIONSHIPS <span>•</span> DECEMBER 4, 2026</div>
+      <div class="race-event-title ddm-race-title">Night One <span aria-hidden="true">›</span></div>
+      <div class="race-event-start ddm-race-start">All series simultaneously <span>·</span> 8:00 PM CST</div>
+    </div>
+    <div class="race-event-timer ddm-race-timer">
+      <div class="ddm-official-timekeeper" aria-label="Official Timekeeper: Audemars Piguet"><div class="ddm-official-timekeeper-label">Official Timekeeper</div><img src="assets/ap-wordmark.png" alt="Audemars Piguet — Le Brassus"></div>
+      <div class="countdown ddm-race-countdown" id="night-one-countdown" role="timer" aria-label="Countdown to Night One">
+        <div class="count-unit"><strong data-race-days>--</strong><span>Days</span></div>
+        <div class="count-unit"><strong data-race-hours>--</strong><span>Hours</span></div>
+        <div class="count-unit"><strong data-race-minutes>--</strong><span>Minutes</span></div>
+        <div class="count-unit"><strong data-race-seconds>--</strong><span>Seconds</span></div>
+      </div>
     </div>
   </div>
-</div>
 </header>
 
 <main class="wrap">
@@ -1436,6 +1586,8 @@ const SPRINTS = [];
   // Keys are normalized driver names; aliases support the league's displayed names.
   const DRIVER_PORTRAITS = {
     'alex': 'assets/drivers/alex.png',
+    'bolt': 'assets/drivers/bolt.png',
+    'boltaction': 'assets/drivers/bolt.png',
     'chancho': 'assets/drivers/chancho.png',
     'chanchopapi': 'assets/drivers/chancho.png',
     'djimmon': 'assets/drivers/djimmon.png',
